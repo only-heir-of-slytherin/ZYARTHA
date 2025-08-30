@@ -1,0 +1,2 @@
+# ZYARTHA
+Paper Trading App 
